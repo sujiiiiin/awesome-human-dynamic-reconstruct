@@ -1,0 +1,209 @@
+# section	short name	key (arXiv:ID | t:title-regex in crawl pool | doi:DOI)	star
+survey	HMR Survey	t:^Recovering 3D Human Mesh From Monocular Images: A Survey	*
+survey	Deep 3D HPE Survey	t:^Recent Advances in Monocular 2D and 3D Human Pose Estimation	
+survey	Monocular HPE Survey	t:^Monocular human pose estimation: A survey of deep learning	
+survey	Monocular 3D HPE SoTA Survey	t:^A Survey of the State of the Art in Monocular 3D Human Pose	
+survey	Markerless MoCap for Gait	t:^Applications and limitations of current markerless motion capture	
+cam	HMMR	t:^Learning 3D Human Dynamics From Video	*
+cam	PHD	t:^Predicting 3D Human Dynamics From Video	
+cam	Temporal Bundle Adjustment	t:^Exploiting Temporal Context for 3D Human Pose Estimation in the Wild	
+cam	VIBE	t:^VIBE: Video Inference	*
+cam	TCMR	t:^Beyond Static Features for Temporally Consistent	*
+cam	MAED	arXiv:2109.02303	
+cam	MPS-Net	t:^Capturing Humans in Motion: Temporal-Attentive	
+cam	GLoT	t:^Global-to-Local Modeling for Video-Based 3D Human	
+cam	PMCE	arXiv:2308.10305	
+cam	Part-based 3D Dynamics	t:^Uncertainty-Aware Human Mesh Recovery from Video	
+cam	Cyclic TTA	t:^Cyclic Test-Time Adaptation on Monocular Video	
+cam	STAF	t:^STAF: 3D Human Mesh Recovery From Video	
+cam	PHALP	t:^Tracking People by Predicting 3D Appearance, Location and Pose$	
+cam	4DHumans	t:^Humans in 4D: Reconstructing and Tracking	*
+cam	PSVT	t:^PSVT: End-to-End Multi-Person 3D Pose and Shape	
+cam	VideoPose3D	t:^3D Human Pose Estimation in Video With Temporal Convolutions	*
+cam	PoseFormer	t:^3D Human Pose Estimation with Spatial and Temporal Transformers	
+cam	MixSTE	t:^MixSTE: Seq2seq Mixed	
+cam	MotionBERT	arXiv:2210.06551	*
+cam	PoseFormerV2	t:^PoseFormerV2	
+cam	KTPFormer	t:^KTPFormer	
+cam	SAM-Body4D	t:^SAM-Body4D	
+cam	FactorizedHMR	t:^FactorizedHMR	
+cam	UT-HMR	t:^UT-HMR	
+cam	CADENCE	t:^CADENCE:Temporally Coherent	
+cam	DanceHMR	t:^DanceHMR	
+cam	ExMR	t:^ExMR: Extremity Motion Refinement	
+cam	Occlusion Masked Modeling	t:^Masked Modeling for Human Motion Recovery Under Occlusions	
+cam	High-Order Temporal Dynamics	t:^Natural Human Motion Recovery by Aligning High-Order	
+world	GLAMR	t:^GLAMR: Global Occlusion-Aware	*
+world	SLAHMR	t:^Decoupling Human and Camera Motion from Videos in the Wild	*
+world	BodySLAM	t:^BodySLAM: Joint Camera Localisation	
+world	PACE	t:^PACE: Human and Camera Motion Estimation	
+world	TRACE	t:^TRACE: 5D Temporal Regression	
+world	ProxyCap	t:^ProxyCap: Real-Time Monocular Full-Body Capture	
+world	RoHM	t:^RoHM: Robust Human Motion Reconstruction	
+world	WHAM	t:^WHAM: Reconstructing World-Grounded	*
+world	TRAM	t:^TRAM: Global Trajectory and Motion	*
+world	WHAC	t:^WHAC: World-grounded Humans and Cameras	
+world	COIN	t:^COIN: Control-Inpainting Diffusion Prior	
+world	SynCHMR	t:^Synergistic Global-Space Camera and Human	
+world	Humans as Checkerboards	t:^Humans as Checkerboards	
+world	GVHMR	t:^World-Grounded Human Motion Recovery via Gravity-View	*
+world	MVLift	t:^Lifting Motion to the 3D World via 2D Diffusion	
+world	HumanMM	t:^HumanMM: Global Human Motion Recovery	
+world	Mocap-2-to-3	t:^Mocap-2-to-3	
+world	GENMO	arXiv:2505.01425	
+world	WATCH	t:^WATCH: World-aware Allied Trajectory	
+world	DuoMo	t:^DuoMo: Dual Motion Diffusion	
+world	OnlineHMR	t:^OnlineHMR	
+world	AnyLift	t:^AnyLift	
+world	Multi-THuMBS	t:^Multi-THuMBS	
+world	ScaleCurve	t:^ScaleCurve	
+world	GravHMR	t:^GravHMR	
+world	MoVelo	t:^MoVelo	
+world	FootAnchor	t:^FootAnchor	
+world	TokCap	t:^TokCap	
+world	FAB	t:^Fast and Accurate Body Estimation in Pixels, World Space	
+scene	Humans as Calibration Pattern	t:^Humans as a Calibration Pattern	
+scene	HSR	t:^HSR: Holistic 3D Human-Scene Reconstruction	
+scene	JOSH	t:^Joint Optimization for 4D Human-Scene Reconstruction	*
+scene	ODHSR	t:^ODHSR	
+scene	HuPrior3R	t:^HuPrior3R	
+scene	EmbodMocap	t:^EmbodMocap	
+scene	HARMONI	t:^HARMONI	
+scene	Human3R	arXiv:2510.06219	
+scene	Scene and Human in One World	t:^Scene and Human in One World	
+scene	Trophies	t:^Trophies: Temporal Reconstruction	
+scene	Low-Overlap 4D HSR	t:^4D Human-Scene Reconstruction from Low-Overlap	
+scene	Recovering Humans in Context	t:^Recovering Humans in Context	
+scene	Dwell3R	t:^Dwell3R	
+scene	GHOST	t:^GHOST: Geometric Human Out-of-sync	
+scene	CHASER	t:^CHASER	
+backbone	HybrIK	t:^HybrIK: A Hybrid Analytical-Neural	
+backbone	CLIFF	t:^CLIFF: Carrying Location	
+backbone	SMPLer-X	t:^SMPLer-X	
+backbone	Multi-HMR	t:^Multi-HMR: Multi-Person Whole-Body	
+backbone	AiOS	t:^AiOS: All-in-One-Stage	
+backbone	TokenHMR	t:^TokenHMR	
+backbone	NLF	t:^Neural Localizer Fields	
+backbone	CameraHMR	t:^CameraHMR	
+backbone	SAT-HMR	t:^SAT-HMR	
+backbone	PromptHMR	t:^PromptHMR	*
+backbone	SAM 3D Body	t:^SAM 3D Body: Robust	*
+backbone	Fast SAM 3D Body	t:^Fast SAM 3D Body	
+backbone	Multi-HMR 2	t:^Multi-HMR 2	
+foot	Footskate Reduction	t:^Reducing Footskate in Human Motion Reconstruction	
+foot	HuMoR	t:^HuMoR: 3D Human Motion Model	*
+foot	Body Momentum	t:^Improving Human Motion Plausibility with Body Momentum	
+foot	3D Foot Motion	t:^Improving 3D Foot Motion Reconstruction	
+scenecontact	PROX	arXiv:1908.06963	*
+scenecontact	LEMO	t:^Learning Motion Priors for 4D Human Body Capture in 3D Scenes	
+scenecontact	BSTRO / RICH	t:^Capturing and Inferring Dense Full-Body Human-Scene Contact	*
+scenecontact	MoCapDeform	t:^MoCapDeform	
+scenecontact	HULC	t:^HULC: 3D Human Motion Capture	
+scenecontact	IPMAN	t:^3D Human Pose Estimation via Intuitive Physics	*
+scenecontact	DECO	t:^DECO: Dense Estimation of 3D Human-Scene Contact	*
+scenecontact	Scene-Aware Multi-Human MoCap	t:^Scene.Aware 3D Multi.Human Motion Capture from a Single Camera	
+scenecontact	PhySIC	t:^PhySIC	
+scenecontact	UniCon3R	arXiv:2604.19923	
+selfcontact	Self-Contact (3DCB)	t:^Learning Complex 3D Human Self-Contact	
+selfcontact	TUCH	t:^On Self-Contact and Human Pose	
+selfcontact	REMIPS	t:^REMIPS	
+selfcontact	BUDDI	arXiv:2306.09337	
+selfcontact	Proxemics & Physics	t:^Closely Interactive Human Reconstruction with Proxemics	
+hoi	CHORE	t:^CHORE: Contact, Human and Object	
+hoi	Interaction Replica	t:^Interaction Replica	
+hoi	VisTracker	t:^Visibility Aware Human-Object Interaction Tracking	
+hoi	HOT	t:^Detecting Human-Object Contact in Images	
+hoi	CONTHO	t:^Joint Reconstruction of 3D Human and Object via Contact-Based	
+hoi	InterTrack	t:^InterTrack	
+hoi	PICO	t:^PICO: Reconstructing 3D People In Contact	
+hoi	Open-Vocabulary HOI	t:^Reconstructing In-the-Wild Open-Vocabulary	
+hoi	ScoreHOI	t:^ScoreHOI	
+hoi	Scalable HOI Motion	t:^Efficient and Scalable Monocular Human-Object Interaction	
+hoi	RHINO	t:^RHINO: Reconstructing Human Interactions	
+hoi	HARI4D	t:^HARI4D	
+physopt	Physical Analysis MoCap	t:^Joint 3D Human Motion Capture and Physical Analysis	
+physopt	Contact & Human Dynamics	t:^Contact and Human Dynamics from Monocular Video	*
+physopt	PhysCap	arXiv:2008.08880	*
+physopt	Gravity-Aware HOR	t:^Gravity-Aware Monocular 3D Human-Object Reconstruction	
+physopt	Physics-based MoEst	t:^Physics-based Human Motion Estimation and Synthesis from Videos	
+physopt	Physics TrajOpt	t:^Trajectory Optimization for Physics-Based Reconstruction	
+physopt	DiffPhy	t:^Differentiable Dynamics for Articulated 3d Human	
+physopt	Physical Consistency Loss	t:^Efficient Human Motion Reconstruction from Monocular Videos with Physical	
+physopt	OSDCap	t:^Optimal-state Dynamics Estimation	
+physopt	Combat Sports Physics	t:^Multi-person Physics-based Pose Estimation for Combat	
+physopt	Physics Moving Camera	t:^Physics-Based Human Pose Estimation from a Single Moving RGB	
+physsim	SimPoE	t:^SimPoE: Simulated Character Control	*
+physsim	Dynamic-Camera Dynamics	t:^Human dynamics from monocular video with dynamic camera movements	
+physsim	Neural MoCon	t:^Neural MoCon	
+physsim	D&D	t:^D&D: Learning Human Dynamics from Dynamic Camera	*
+physsim	PoseTriplet	t:^PoseTriplet	
+physsim	MultiPhys	t:^MultiPhys	
+physsim	Physical Motion Restoration	t:^A Plug-And-Play Physical Motion Restoration	
+physsim	PhysHMR	t:^PhysHMR	
+physsim	FlowHMR	t:^FlowHMR	
+physsim	RePHO	t:^Recovering Physically Plausible Human-Object Interactions from Monocular	
+physsim	MimicPhys	t:^MimicPhys	
+physlearn	Weakly-Sup Dynamics	t:^Weakly-supervised Learning of Human Dynamics	
+physlearn	Image to Stability	t:^From Image to Stability	
+physlearn	Neural PhysCap	t:^Neural monocular 3D human motion capture with physical awareness	*
+force	Human Utilities	t:^Inferring Forces and Learning Human Utilities from Videos	
+force	Motion & Forces of Person-Object	t:^Estimating 3D Motion and Forces of Person-Object Interactions	*
+force	Forces of HOI (IJCV)	t:^Estimating 3D Motion and Forces of Human.Object Interactions from Internet	
+force	Athlete GRF (CNN)	t:^Predicting Athlete Ground Reaction Forces and Moments From Spatio	
+force	GRF from 2D Pose	t:^Estimating Ground Reaction Forces from Two-Dimensional Pose	
+force	UnderPressure	arXiv:2208.04598	
+force	PhysPT	t:^PhysPT: Physics-aware Pretrained Transformer	*
+force	Physics-Informed GRF	t:^Physics-Informed Ground Reaction Dynamics from Human Motion	
+force	Forces for Motion Understanding	t:^Beyond Motion Pattern: An Empirical Study of Physical Forces	
+force	Gravity-guided Contact Dynamics	t:^Gravity-guided Contact Dynamics Estimation	
+force	ForceBody	t:^ForceBody	
+force	PACT	t:^PACT: End-to-End Learning of Human Pose, Contacts	*
+torque	Data-driven Inverse Dynamics	t:^Data-driven inverse dynamics for human motion	
+torque	Learning Inverse Dynamics	t:^Learning-Based Inverse Dynamics of Human Motion	
+torque	OpenCap	t:^OpenCap: Human movement dynamics from smartphone videos	*
+torque	ImDy	t:^ImDy: Human Inverse Dynamics	*
+torque	Joint Torque Benchmark	t:^Towards Human Inverse Dynamics from Real Images	
+torque	Portable Biomechanics Lab	t:^Portable Biomechanics Laboratory: Clinically Accessible	
+torque	OpenCap Monocular	t:^OpenCap Monocular	*
+torque	Noisy Poses & Inverse Dynamics	t:^How Noisy Poses Break Inverse Dynamics	
+muscle	Muscles in Action	arXiv:2212.02978	
+muscle	SKEL	t:^From Skin to Skeleton	*
+muscle	Differentiable Biomechanics	t:^Differentiable Biomechanics Unlocks Opportunities	
+muscle	Biomechanical Video Kinematics	t:^3D Kinematics Estimation from Video with a Biomechanical Model	
+muscle	MANIKIN	t:^MANIKIN	
+muscle	HSMR	t:^Reconstructing Humans with a Biomechanically Accurate Skeleton	*
+muscle	BioPose	t:^BioPose	
+muscle	Biomech Confidence Intervals	t:^Biomechanical Reconstruction with Confidence Intervals	
+muscle	SKEL-CF	t:^SKEL-CF	
+muscle	MonoMSK	t:^MonoMSK	
+muscle	BioHuman	t:^BioHuman	
+muscle	Biomechanical 3D Body	t:^Biomechanical 3D Body: Self-Supervised	
+muscle	Probabilistic Biomech Recon	t:^Probabilistic Monocular Biomechanical Reconstruction	
+data4d	Human3.6M	doi:10.1109/TPAMI.2013.248	*
+data4d	MPI-INF-3DHP	t:^Monocular 3D Human Pose Estimation in the Wild Using Improved CNN	
+data4d	3DPW	doi:10.1007/978-3-030-01249-6_37	*
+data4d	AMASS	t:^AMASS: Archive of Motion Capture	*
+data4d	HuMMan	t:^HuMMan	
+data4d	SLOPER4D	t:^SLOPER4D	
+data4d	EMDB	t:^EMDB: The Electromagnetic Database	*
+data4d	BEDLAM	t:^BEDLAM: A Synthetic Dataset	*
+data4d	BEDLAM2.0	t:^BEDLAM2.0	
+data4d	WorldPose	t:^WorldPose: A World Cup Dataset	
+data4d	AthletePose3D	t:^AthletePose3D	
+data4d	VOccl3D	t:^VOccl3D	
+data4d	Complex 4D MoCap	t:^A Dataset and Evaluation for Complex 4D Markerless	
+data4d	CalTennis	t:^CalTennis	
+data4d	Ego-Exo4D Meshes	t:^Ego-Exo4D Human Meshes Dataset	
+data4d	High Camera Dynamics	t:^A Diagnostic Study of World-Space Human Recovery	
+data4d	XmoPipe	t:^XmoPipe	
+datacontact	BEHAVE	t:^BEHAVE: Dataset and Method	*
+datacontact	InterCap	t:^InterCap: Joint Markerless 3D Tracking	
+datacontact	Hi4D	t:^Hi4D	
+datacontact	HiPHI	t:^HiPHI	
+dataforce	GroundLink	t:^GroundLink: A Dataset Unifying	*
+dataforce	AddBiomechanics	t:^AddBiomechanics: Automating	
+dataforce	AddBiomechanics Dataset	t:^AddBiomechanics Dataset	*
+dataforce	OpenCapBench	t:^OpenCapBench	
+dataforce	MotionPRO	t:^MotionPRO	
+dataforce	CARE-PD	t:^CARE-PD	
+dataforce	SynthGait-19K	t:^SynthGait-19K	

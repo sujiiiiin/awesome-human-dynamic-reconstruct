@@ -1,0 +1,61 @@
+# short name	code|web	url   (applied only if the URL answers 200; "-" clears the field)
+WHAC	code	https://github.com/wqyin/WHAC
+WHAM	code	https://github.com/yohanshin/WHAM
+WHAM	web	https://wham.is.tue.mpg.de
+GVHMR	code	https://github.com/zju3dv/GVHMR
+TRAM	code	https://github.com/yufu-wang/tram
+SLAHMR	code	https://github.com/vye16/slahmr
+GLAMR	code	https://github.com/NVlabs/GLAMR
+TRACE	code	https://github.com/Arthur151/ROMP
+PACE	web	https://nvlabs.github.io/PACE
+COIN	web	https://nvlabs.github.io/COIN
+SynCHMR	web	https://paulchhuang.github.io/synchmr
+GENMO	web	https://research.nvidia.com/labs/dair/genmo
+PHD	code	https://github.com/jasonyzhang/phd
+HuMoR	code	https://github.com/davrempe/humor
+HuMoR	web	https://geometry.stanford.edu/projects/humor
+PROX	code	https://github.com/mohamedhassanmus/prox
+PROX	web	https://prox.is.tue.mpg.de
+LEMO	code	https://github.com/sanweiliti/LEMO
+BSTRO / RICH	code	https://github.com/paulchhuang/bstro
+BSTRO / RICH	web	https://rich.is.tue.mpg.de
+IPMAN	code	https://github.com/sha2nkt/ipman-r
+IPMAN	web	https://ipman.is.tue.mpg.de
+DECO	web	https://deco.is.tue.mpg.de
+HULC	web	https://vcai.mpi-inf.mpg.de/projects/HULC
+MoCapDeform	code	https://github.com/Malefikus/MoCapDeform
+TUCH	code	https://github.com/muelea/tuch
+TUCH	web	https://tuch.is.tue.mpg.de
+BUDDI	code	https://github.com/muelea/buddi
+CHORE	code	https://github.com/xiexh20/CHORE
+VisTracker	code	https://github.com/xiexh20/VisTracker
+PICO	web	https://pico.is.tue.mpg.de
+Contact & Human Dynamics	code	https://github.com/davrempe/contact-human-dynamics
+Contact & Human Dynamics	web	https://geometry.stanford.edu/projects/human-dynamics-eccv-2020
+Motion & Forces of Person-Object	code	https://github.com/zongmianli/Estimating-3D-Motion-Forces
+Motion & Forces of Person-Object	web	https://www.di.ens.fr/willow/research/motionforcesfromvideo
+PhysPT	code	https://github.com/Yufei-Zhang/PhysPT
+GroundLink	code	https://github.com/hanxingjian/GroundLink
+GroundLink	web	https://csr.bu.edu/groundlink
+OpenCap	code	https://github.com/stanfordnmbl/opencap-core
+OpenCap	web	https://www.opencap.ai
+AddBiomechanics	code	https://github.com/keenon/AddBiomechanics
+AddBiomechanics Dataset	web	https://addbiomechanics.org
+Muscles in Action	code	https://github.com/mchiquier/musclesinaction
+Muscles in Action	web	https://musclesinaction.cs.columbia.edu
+NLF	code	https://github.com/isarandi/nlf
+SMPLer-X	code	https://github.com/caizhongang/SMPLer-X
+CameraHMR	code	https://github.com/pixelite1201/CameraHMR
+CameraHMR	web	https://camerahmr.is.tue.mpg.de
+AMASS	code	https://github.com/nghorbani/amass
+AMASS	web	https://amass.is.tue.mpg.de
+Human3.6M	web	http://vision.imar.ro/human3.6m/description.php
+3DPW	web	https://virtualhumans.mpi-inf.mpg.de/3DPW
+MPI-INF-3DHP	web	https://vcai.mpi-inf.mpg.de/3dhp-dataset
+SLOPER4D	code	https://github.com/climbingdaily/SLOPER4D
+HuMMan	web	https://caizhongang.github.io/projects/HuMMan
+Hi4D	code	https://github.com/yifeiyin04/Hi4D
+InterCap	code	https://github.com/YinghaoHuang91/InterCap
+EMDB	web	https://eth-ait.github.io/emdb
+BEDLAM2.0	web	https://bedlam2.is.tue.mpg.de
+MANIKIN	code	https://github.com/jiaxi-jiang/MANIKIN
